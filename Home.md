@@ -1,0 +1,2 @@
+# Welcome to the Project-Assemble wiki!
+Project Assemble is an attempt to create a successor to the Custom Robo games from the Nintendo 64, Nintendo Game Cube, and the Nintendo DS. It will feature multiplayer in which you can challenge up to 3 of your friends in a free for all battle, and robots you can customize. On this wiki you will be able to find various information about the game, including part statistics, gameplay mechanics, and story!
